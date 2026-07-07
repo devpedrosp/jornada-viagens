@@ -18,17 +18,10 @@
   color: var(--text-primary-color);
 }
 
-.categories-cards .card h3 {
-  font-size: 28px;
-  font-weight: var(--titles-weight);
-}
-
-/* trick */
 .categories-cards .card.single-line {
   padding-top: 50px;
 }
 
-/* trick */
 .categories-cards .card.single-line.transfer img {
   margin: 10px 0 20px;
 }
