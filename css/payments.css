@@ -22,3 +22,18 @@
 .payments .image-gallery .colspan-2 {
   grid-column: span 2;
 }
+
+@media screen and (min-width: 768px) {
+  .payments .image-gallery .image.first {
+    background: url(..//img/gallery1-tablet.png);
+    background-size: cover;
+  }
+  .payments .image-gallery .image.second {
+    background: url(..//img/gallery2-tablet.png);
+    background-size: cover;
+  }
+  .payments .image-gallery .image.thirdy {
+    background: url(..//img/gallery3-tablet.png);
+    background-size: cover;
+  }
+}
