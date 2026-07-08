@@ -2,6 +2,23 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
-  height: 468px;
+  height: 460px;
   margin-top: 24px;
+}
+
+.payments .image-gallery .image.first {
+  background: url(..//img/gallery1-mobile.png);
+  background-size: cover;
+}
+.payments .image-gallery .image.second {
+  background: url(..//img/gallery2-mobile.png);
+  background-size: cover;
+}
+.payments .image-gallery .image.thirdy {
+  background: url(..//img/gallery3-mobile.png);
+  background-size: cover;
+}
+
+.payments .image-gallery .colspan-2 {
+  grid-column: span 2;
 }
