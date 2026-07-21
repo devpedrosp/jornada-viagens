@@ -6,7 +6,6 @@
   margin-top: 24px;
   width: 100%;
 }
-
 .payments .content-container .image-gallery .image.first {
   background: url(..//img/gallery1-mobile.png);
   background-size: cover;
@@ -19,11 +18,30 @@
   background: url(..//img/gallery3-mobile.png);
   background-size: cover;
 }
-
 .payments .content-container .image-gallery .colspan-2 {
   grid-column: span 2;
 }
-
+/* PACOTES DE VIAGENS */
+.travel-packages.payments h3.content-title {
+  font-size: 40px;
+  font-weight: var(--title-weight);
+  margin: 0 0 24px;
+}
+.travel-packages.payments p {
+  margin-bottom: 24px;
+}
+.travel-packages.payments .content-container .image-gallery .image.first {
+  background: url(..//img/travel-packages/gallery1-mobile.png);
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.second {
+  background: url(..//img/travel-packages/gallery2-mobile.png);
+  background-size: cover;
+}
+.travel-packages.payments .content-container .image-gallery .image.thirdy {
+  background: url(..//img/travel-packages/gallery3-mobile.png);
+  background-size: cover;
+}
 @media screen and (min-width: 768px) {
   .payments .content-container .image-gallery .image.first {
     background: url(..//img/gallery1-tablet.png);
@@ -37,8 +55,20 @@
     background: url(..//img/gallery3-tablet.png);
     background-size: cover;
   }
+  /* PACOTES DE VIAGENS */
+  .travel-packages.payments .content-container .image-gallery .image.first {
+    background: url(..//img/travel-packages/gallery1-tablet.png);
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.second {
+    background: url(..//img/travel-packages/gallery2-tablet.png);
+    background-size: cover;
+  }
+  .travel-packages.payments .content-container .image-gallery .image.thirdy {
+    background: url(..//img/travel-packages/gallery3-tablet.png);
+    background-size: cover;
+  }
 }
-
 @media screen and (min-width: 1440px) {
   .payments .content-container {
     display: flex;

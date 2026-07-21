@@ -1,14 +1,12 @@
 .offers {
   margin-bottom: 104px;
 }
-
 .offers-cards {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 24px;
 }
-
 .offers-cards .card {
   color: var(--text-secondary-color);
   background-color: black;
@@ -22,44 +20,36 @@
 .offers-cards .card header {
   margin-bottom: 24px;
 }
-
 .offers-cards .card header p {
   font-size: 20px;
   font-weight: var(--text-weigth);
 }
-
 .offers-cards .card header h3 {
   font-size: 40px;
   font-weight: var(--title-weight);
   margin: 8px 0 0;
 }
-
 .offers-cards .card header span {
   display: inline-block;
   font-size: 32px;
   margin-top: 24px;
 }
-
 .offers-cards .card.japao {
   background: url(../img/bg-card-japao.png) no-repeat;
   background-size: cover;
 }
-
 .offers-cards .card.san-Andreas {
   background: url(../img/bg-card-san-andreas.png) no-repeat;
   background-size: cover;
 }
-
 .offers-cards .card.paraiba {
   background: url(../img/bg-card-paraiba.png) no-repeat;
   background-size: cover;
 }
-
 .offers-cards .card.manaus {
   background: url(../img/bg-card-manaus.png) no-repeat;
   background-size: cover;
 }
-
 @media screen and (min-width: 768px) {
   .offers-cards {
     flex-direction: row;
@@ -67,7 +57,6 @@
     justify-content: center;
   }
 }
-
 @media screen and (min-width: 1024px) {
   .offers-cards .card {
     width: 420px;
@@ -80,13 +69,11 @@
     font-size: 40px;
   }
 }
-
 @media screen and (min-width: 1440px) {
   .offers-cards .card {
     width: 588px;
   }
 }
-
 @media screen and (min-width: 1920px) {
   .offers-cards .offers-cards {
     width: 1250px;
