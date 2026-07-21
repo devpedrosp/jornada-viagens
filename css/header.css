@@ -7,25 +7,20 @@
   padding: 38px 48px;
   position: relative;
 }
-
 .logo {
   display: inline-block;
 }
-
 .img-mobile {
   display: block;
   width: 68px;
   height: 64px;
 }
-
 .img-desktop {
   display: none;
 }
-
 .navigation-menu {
   margin-top: 24px;
 }
-
 input[type="checkbox"]:checked ~ nav {
   display: block;
   position: absolute;
@@ -34,26 +29,24 @@ input[type="checkbox"]:checked ~ nav {
   width: 100%;
   background-color: var(--background-tertiary-color);
 }
-
 nav {
   display: none;
 }
-
 .list-links {
   list-style: none;
 }
-
 .list-links li {
   margin: 16px 0;
 }
-
 .list-links li a {
   color: var(--text-secondary-color);
   text-decoration: none;
   font-weight: var(--menu-text-weight);
   font-size: 24px;
 }
-
+.list-links li a.active {
+  text-decoration: underline;
+}
 @media screen and (min-width: 768px) {
   .navigation-menu {
     margin-top: 0;
@@ -75,7 +68,6 @@ nav {
     margin: 0;
   }
 }
-
 @media screen and (min-width: 1024px) {
   .main-header {
     padding: 38px 120px;
@@ -92,7 +84,6 @@ nav {
     color: var(--primary-color);
   }
 }
-
 @media screen and (min-width: 1920px) {
   .main-header {
     padding: 38px 160px;

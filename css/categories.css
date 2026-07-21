@@ -5,7 +5,6 @@
   gap: 24px;
   margin-top: 64px;
 }
-
 .categories-cards .card {
   width: 312px;
   height: 220px;
@@ -17,15 +16,12 @@
   text-decoration: none;
   color: var(--text-primary-color);
 }
-
 .categories-cards .card.single-line {
   padding-top: 50px;
 }
-
 .categories-cards .card.single-line.transfer img {
   margin: 10px 0 20px;
 }
-
 @media screen and (min-width: 768px) {
   .categories-cards {
     flex-direction: row;
@@ -36,13 +32,11 @@
     width: 100%;
   }
 }
-
 @media screen and (min-width: 1024px) {
   .categories-cards .card {
     width: 430px;
   }
 }
-
 @media screen and (min-width: 1440px) {
   .categories-cards .card {
     width: 280px;
