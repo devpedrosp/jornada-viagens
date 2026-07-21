@@ -4,7 +4,8 @@ Projeto desenvolvido durante curso da plataforma **Alura**, com foco na aprendiz
 
 ## 📸 Preview
 
-<img width="50%" height="50%" alt="screenshotdevpedrosp github io_jornada-viagens_" src="https://github.com/user-attachments/assets/23e8f902-83c9-40ff-9358-d15478f9aa2f" />
+<img width="100%" height="50%" alt="screenshotdevpedrosp github io_jornada-viagens_" src="https://github.com/user-attachments/assets/5237fa48-c399-4670-8c20-9290edb1b35d" />
+
 
 ## 🛠️ Tecnologias Utilizadas
 
